@@ -3,7 +3,8 @@
 AI for sustainability final project: semantic analysis and AI-assisted
 exploration of Penn's historical campus master plans. The full plan is in
 [VISION.md](VISION.md). Parts 1 and 2 are done; the results are written up in
-the [final report](docs/final_report.md).
+the [final report](docs/final_report.md) and its
+[three-page version](docs/final_report_short.md) (`sh docs/make_pdf.sh <name>` exports either to PDF).
 
 | Vision step | State |
 |---|---|

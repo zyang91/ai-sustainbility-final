@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 280" width="700" height="280" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Share of each period's passages about parking and about pedestrian circulation">
+  <rect width="700" height="280" fill="#ffffff"/>
+  <g stroke="#d6d1c2" stroke-width="1"><path d="M60 230H590"/><path d="M60 160H590"/><path d="M60 90H590"/></g>
+  <g font-size="13" fill="#4b4a44" text-anchor="end"><text x="52" y="234">0%</text><text x="52" y="164">5%</text><text x="52" y="94">10%</text></g>
+  <g font-size="13" fill="#4b4a44" text-anchor="middle">
+    <text x="70" y="254">1948</text><text x="170" y="254">1960s</text><text x="270" y="254">Late 1970s</text>
+    <text x="370" y="254">1980s</text><text x="470" y="254">1990s</text><text x="570" y="254">2006-2018</text>
+  </g>
+  <polyline fill="none" stroke="#b07a1a" stroke-width="2.5" points="70,174 170,129.2 270,169.8 370,181 470,186.6 570,179.6"/>
+  <polyline fill="none" stroke="#1c5cab" stroke-width="2.5" points="70,174 170,137.6 270,74.6 370,113.8 470,53.6 570,60.6"/>
+  <g fill="#b07a1a" stroke="#ffffff" stroke-width="1.5"><circle cx="70" cy="174" r="5"/><circle cx="170" cy="129.2" r="5"/><circle cx="270" cy="169.8" r="5"/><circle cx="370" cy="181" r="5"/><circle cx="470" cy="186.6" r="5"/><circle cx="570" cy="179.6" r="5"/></g>
+  <g fill="#1c5cab" stroke="#ffffff" stroke-width="1.5"><circle cx="70" cy="174" r="5"/><circle cx="170" cy="137.6" r="5"/><circle cx="270" cy="74.6" r="5"/><circle cx="370" cy="113.8" r="5"/><circle cx="470" cy="53.6" r="5"/><circle cx="570" cy="60.6" r="5"/></g>
+  <g font-size="14" fill="#15140f"><text x="582" y="58">Pedestrian</text><text x="582" y="74" font-size="12" fill="#4b4a44">circulation, 12%</text><text x="582" y="184">Parking and</text><text x="582" y="200" font-size="12" fill="#4b4a44">traffic, 4%</text></g>
+  <text x="60" y="22" font-size="14" font-weight="bold" fill="#15140f">Share of each period's passages</text>
+</svg>

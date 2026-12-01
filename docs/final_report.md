@@ -81,23 +81,7 @@ draft or published status and source in
 
 ## 3. Methods
 
-```
-scanned PDFs ──► page images ──► PP-OCRv6 (layout, orientation, detection, recognition)
-                     │                          │
-                     ▼                          ▼
-        sampled paragraphs ──► typed by hand ──► OCR benchmark ──► choice of model
-                                                                        │
-     full archive, 1,787 pages ──► page review by hand ──► prose filter ─┘
-                     │
-                     ▼
-        1,754 passages with plan, year, status and pages
-              │                                   │
-              ▼                                   ▼
-   bge-base embeddings                 ChromaDB index ──► llama3.1:8b ──► answer with [n] citations
-   themes, clusters, similarity                                           │
-                                                                          ▼
-                                                               18 questions × 3 runs
-```
+![The pipeline. Blue boxes are processing stages, brown boxes are the two evaluations.](figures/pipeline.svg)
 
 ### 3.1 Ground truth typed by a person
 
