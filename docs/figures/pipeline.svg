@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Pipeline from scanned pages to cited answers">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4b4a44"/></marker>
+  </defs>
+  <rect width="900" height="236" fill="#ffffff"/>
+  <g fill="#f3f6fb" stroke="#1c5cab" stroke-width="1.5">
+    <rect x="10" y="40" width="150" height="64" rx="4"/>
+    <rect x="190" y="40" width="150" height="64" rx="4"/>
+    <rect x="370" y="40" width="150" height="64" rx="4"/>
+    <rect x="550" y="40" width="150" height="64" rx="4"/>
+    <rect x="730" y="6" width="160" height="56" rx="4"/>
+    <rect x="730" y="82" width="160" height="56" rx="4"/>
+  </g>
+  <g fill="#fbf6ea" stroke="#b07a1a" stroke-width="1.5">
+    <rect x="150" y="168" width="230" height="56" rx="4"/>
+    <rect x="700" y="168" width="190" height="56" rx="4"/>
+  </g>
+  <g fill="none" stroke="#4b4a44" stroke-width="1.5" marker-end="url(#a)">
+    <path d="M160 72H188"/><path d="M340 72H368"/><path d="M520 72H548"/>
+    <path d="M700 62L728 40"/><path d="M700 82L728 104"/>
+    <path d="M265 168V106"/><path d="M810 138V166"/>
+  </g>
+  <g text-anchor="middle" fill="#15140f">
+    <g font-size="15" font-weight="bold">
+      <text x="85" y="67">Scanned plans</text>
+      <text x="265" y="67">OCR</text>
+      <text x="445" y="67">Clean corpus</text>
+      <text x="625" y="67">1,754 passages</text>
+      <text x="810" y="30">Semantic analysis</text>
+      <text x="810" y="106">Assistant</text>
+      <text x="265" y="192">OCR benchmark</text>
+      <text x="795" y="192">Evaluation</text>
+    </g>
+    <g font-size="12.5" fill="#4b4a44">
+      <text x="85" y="87">33 PDFs, 1,787 pages</text>
+      <text x="265" y="87">PP-OCRv6, laptop CPU</text>
+      <text x="445" y="87">page review, prose filter</text>
+      <text x="625" y="87">plan, year, status, pages</text>
+      <text x="810" y="49">themes and clusters</text>
+      <text x="810" y="125">ChromaDB + llama3.1:8b</text>
+      <text x="265" y="211">92 paragraphs typed by hand</text>
+      <text x="795" y="211">18 questions, 3 runs each</text>
+      <text x="300" y="142" text-anchor="start">scores the OCR</text>
+    </g>
+  </g>
+</svg>
