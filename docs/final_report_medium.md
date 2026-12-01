@@ -208,14 +208,6 @@ beside a steady concern with parking. Because shares measure attention rather
 than position, whether the plans' stance on parking changed remains a question
 for close reading, which the assistant can now direct to the right pages.
 
-**Citations make checking possible; they do not replace it.** The assistant
-puts the right page in front of the reader in 37 of 39 runs, but the sentence
-written on top of that page is sometimes wrong in a way that reads exactly
-like a right one. A number that appears in a source is not a sentence the
-source supports. A system like this should be presented as a finding aid whose
-answers are provisional, and the project's interface shows the scanned page
-beside every answer for that reason.
-
 **Conclusion.** An open, local pipeline can make a seventy-year scanned
 archive searchable and analysable on one laptop, with no paid service and no
 text leaving the machine: 6.3 CPU hours of OCR, two minutes of embedding and
