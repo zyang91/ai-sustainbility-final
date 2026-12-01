@@ -10,7 +10,7 @@ const SEM = "Semantics";
 const RAG = "Assistant";
 const END = "Findings";
 
-function Stat({ n, children, big }: { n: ReactNode; children: ReactNode; big?: boolean }) {
+export function Stat({ n, children, big }: { n: ReactNode; children: ReactNode; big?: boolean }) {
   return (
     <div>
       <div className={big ? "figure-big" : "figure-mid"}>{n}</div>
@@ -20,7 +20,7 @@ function Stat({ n, children, big }: { n: ReactNode; children: ReactNode; big?: b
 }
 
 /** A route of stations on one line; each station appears at its step. */
-function Route({ stations, at }: { stations: [string, string, string][]; at: number[] }) {
+export function Route({ stations, at }: { stations: [string, string, string][]; at: number[] }) {
   const step = useStep();
   const shown = at.filter((a) => step >= a).length;
   const n = stations.length, w = 100 / n;
@@ -42,7 +42,7 @@ function Route({ stations, at }: { stations: [string, string, string][]; at: num
   );
 }
 
-function Claim() {
+export function Claim() {
   const s = useStep();
   const x = (t: string) => <span className={s >= 1 ? "bad" : "plain"}>{t}</span>;
   return (
