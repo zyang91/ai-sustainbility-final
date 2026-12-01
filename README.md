@@ -2,7 +2,8 @@
 
 AI for sustainability final project: semantic analysis and AI-assisted
 exploration of Penn's historical campus master plans. The full plan is in
-[VISION.md](VISION.md). Parts 1 and 2 are done.
+[VISION.md](VISION.md). Parts 1 and 2 are done; the results are written up in
+the [final report](docs/final_report.md).
 
 | Vision step | State |
 |---|---|
@@ -181,3 +182,13 @@ section names at the bottom jump to any slide. The deck has three looks, each a
 reproduction of the archive: **Folder** (typed sheets in an archive folder),
 **Blueprint** (diazo planning drawings) and **Print** (a 1960s development plan).
 Switch with the buttons at the bottom or the `t` key; the choice is remembered.
+
+### Ten-minute pitch
+
+`slides/pitch.html` is a second page of the same project: ten slides
+(`slides/src/pitch.tsx`) that reuse the deck's charts and looks. The speaking
+script, with every key press marked and a time for each slide, is
+[docs/pitch_script.md](docs/pitch_script.md).
+
+    cd slides && npm run dev                      # http://localhost:8521/pitch.html
+    npm run build                                 # slides/dist/pitch.html beside index.html
